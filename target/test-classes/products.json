@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Producto A",
+    "price": 100.0,
+    "description": "Desc A",
+    "image": "imgA.jpg",
+    "specs": {
+      "Color": "Rojo",
+      "Peso": "1.5kg",
+      "Material": "Plástico"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Producto B",
+    "price": 200.0,
+    "description": "Desc B",
+    "image": "imgB.jpg",
+    "specs": {
+      "Color": "Azul",
+      "Peso": "1.2kg",
+      "Material": "Metal"
+    }
+  }
+]

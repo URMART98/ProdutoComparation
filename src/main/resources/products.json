@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 150.75,
+    "description": "Laptop de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/laptop.jpg",
+    "specs": {
+      "RAM": "8GB",
+      "CPU": "Intel i4",
+      "Storage": "192GB SSD"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "price": 201.5,
+    "description": "Smartphone de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/smartphone.jpg",
+    "specs": {
+      "RAM": "12GB",
+      "CPU": "Intel i5",
+      "Storage": "256GB SSD"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Tablet",
+    "price": 252.25,
+    "description": "Tablet de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/tablet.jpg",
+    "specs": {
+      "RAM": "16GB",
+      "CPU": "Intel i6",
+      "Storage": "320GB SSD"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Monitor",
+    "price": 303.0,
+    "description": "Monitor de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/monitor.jpg",
+    "specs": {
+      "RAM": "20GB",
+      "CPU": "Intel i7",
+      "Storage": "384GB SSD"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Keyboard",
+    "price": 353.75,
+    "description": "Keyboard de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/keyboard.jpg",
+    "specs": {
+      "RAM": "4GB",
+      "CPU": "Intel i8",
+      "Storage": "448GB SSD"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mouse",
+    "price": 404.5,
+    "description": "Mouse de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/mouse.jpg",
+    "specs": {
+      "RAM": "8GB",
+      "CPU": "Intel i9",
+      "Storage": "512GB SSD"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Printer",
+    "price": 455.25,
+    "description": "Printer de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/printer.jpg",
+    "specs": {
+      "RAM": "12GB",
+      "CPU": "Intel i10",
+      "Storage": "576GB SSD"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Router",
+    "price": 506.0,
+    "description": "Router de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/router.jpg",
+    "specs": {
+      "RAM": "16GB",
+      "CPU": "Intel i11",
+      "Storage": "640GB SSD"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Smartwatch",
+    "price": 556.75,
+    "description": "Smartwatch de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/smartwatch.jpg",
+    "specs": {
+      "RAM": "20GB",
+      "CPU": "Intel i3",
+      "Storage": "704GB SSD"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Camera",
+    "price": 607.5,
+    "description": "Camera de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/camera.jpg",
+    "specs": {
+      "RAM": "4GB",
+      "CPU": "Intel i4",
+      "Storage": "768GB SSD"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Speaker",
+    "price": 658.25,
+    "description": "Speaker de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/speaker.jpg",
+    "specs": {
+      "RAM": "8GB",
+      "CPU": "Intel i5",
+      "Storage": "832GB SSD"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Headphones",
+    "price": 709.0,
+    "description": "Headphones de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/headphones.jpg",
+    "specs": {
+      "RAM": "12GB",
+      "CPU": "Intel i6",
+      "Storage": "896GB SSD"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Microphone",
+    "price": 759.75,
+    "description": "Microphone de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/microphone.jpg",
+    "specs": {
+      "RAM": "16GB",
+      "CPU": "Intel i7",
+      "Storage": "960GB SSD"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Webcam",
+    "price": 810.5,
+    "description": "Webcam de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/webcam.jpg",
+    "specs": {
+      "RAM": "20GB",
+      "CPU": "Intel i8",
+      "Storage": "1024GB SSD"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Projector",
+    "price": 861.25,
+    "description": "Projector de alta calidad con caracter\u00edsticas avanzadas.",
+    "image": "https://example.com/images/projector.jpg",
+    "specs": {
+      "RAM": "4GB",
+      "CPU": "Intel i9",
+      "Storage": "1088GB SSD"
+    }
+  }
+]
